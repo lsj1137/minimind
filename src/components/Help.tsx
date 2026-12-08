@@ -93,6 +93,23 @@ export default function Help(props: HelpProps) {
           ✉ lsj1137jsl@gmail.com
           <div style={{ height: "4px" }}></div>© 2025 Mini-Mind Project. All
           rights reserved.
+          <div style={{ marginTop: "10px" }}>
+            <a
+              className="stillim-badge"
+              href="https://stillim.dev"
+              target="_blank"
+              rel="noopener"
+              style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: 'inherit', textDecoration: 'none' }}
+            >
+              <span aria-hidden="true" style={{ display: 'inline-grid', gridTemplateColumns: 'repeat(2, 4px)', gap: 1.5 }}>
+                <i style={{ width: 4, height: 4, borderRadius: '50%', background: 'currentColor', opacity: 0.36 }} />
+                <i style={{ width: 4, height: 4, borderRadius: '50%', background: 'currentColor', opacity: 0.36 }} />
+                <i style={{ width: 4, height: 4, borderRadius: '50%', background: 'currentColor', opacity: 0.36 }} />
+                <i style={{ width: 4, height: 4, borderRadius: '50%', background: 'currentColor', opacity: 1 }} />
+              </span>
+              stillim
+            </a>
+          </div>
         </div>
 
         <button onClick={() => setIsHelpOpen(false)} style={closeButtonStyle}>
